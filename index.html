@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spitali Rajonal Dardania</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="emergency-bar">
+    <div class="container">
+      <strong>Urgjenca 24/7</strong>
+      <span>Telefoni: <a href="tel:112">112</a> &middot; <a href="tel:+38338500600">038 500 600</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Spitali Rajonal Dardania</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menyja</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Ballina</a></li>
+          <li><a href="#repartet">Repartet</a></li>
+          <li><a href="#">Mjekët</a></li>
+          <li><a href="#kontakti">Kontakti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro container">
+      <div class="intro-text">
+        <h1>Mirë se vini në Spitalin Rajonal Dardania</h1>
+        <p>Spitali Rajonal Dardania ofron shërbime shëndetësore dytësore për banorët e rajonit që nga viti 1978. Në spital punojnë mbi 300 mjekë, infermierë dhe staf mbështetës, të organizuar në gjashtë reparte kryesore.</p>
+        <p>Pacientët mund të paraqiten drejtpërdrejt në urgjencë ose me referim nga mjeku i familjes për kontrolla specialistike. Për informata rreth termineve, kontaktoni sportelin e pranimit.</p>
+      </div>
+      <div class="image-placeholder">Foto e spitalit</div>
+    </section>
+
+    <section id="repartet" class="departments">
+      <div class="container">
+        <h2>Repartet</h2>
+        <ul class="department-list">
+          <li>
+            <h3>Kardiologji</h3>
+            <p>Diagnostikimi dhe trajtimi i sëmundjeve të zemrës dhe enëve të gjakut.</p>
+          </li>
+          <li>
+            <h3>Pediatri</h3>
+            <p>Kujdes shëndetësor për fëmijët nga lindja deri në moshën 18 vjeç.</p>
+          </li>
+          <li>
+            <h3>Gjinekologji</h3>
+            <p>Kontrolla gjinekologjike, përcjellja e shtatzënisë dhe lindjet.</p>
+          </li>
+          <li>
+            <h3>Ortopedi</h3>
+            <p>Trajtimi i lëndimeve dhe sëmundjeve të kockave e nyjeve.</p>
+          </li>
+          <li>
+            <h3>Neurologji</h3>
+            <p>Sëmundjet e sistemit nervor, si migrena, epilepsia dhe goditja në tru.</p>
+          </li>
+          <li>
+            <h3>Kirurgji</h3>
+            <p>Ndërhyrje kirurgjikale të përgjithshme, të planifikuara dhe urgjente.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="hours container">
+      <h2>Orari</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Shërbimi</th>
+              <th>E hënë – E premte</th>
+              <th>E shtunë – E diel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Urgjenca</td>
+              <td>24 orë</td>
+              <td>24 orë</td>
+            </tr>
+            <tr>
+              <td>Ambulancat specialistike</td>
+              <td>07:30 – 15:30</td>
+              <td>Mbyllur</td>
+            </tr>
+            <tr>
+              <td>Laboratori</td>
+              <td>07:00 – 19:00</td>
+              <td>08:00 – 12:00</td>
+            </tr>
+            <tr>
+              <td>Vizitat te pacientët</td>
+              <td>14:00 – 16:00, 18:00 – 19:30</td>
+              <td>10:00 – 12:00, 15:00 – 18:00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Gjatë vizitave lejohen më së shumti dy vizitorë për pacient. Në repartin e pediatrisë lejohet një prind në çdo kohë.</p>
+    </section>
+  </main>
+
+  <footer id="kontakti" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>Spitali Rajonal Dardania</h3>
+        <p>Rruga e Spitalit, nr. 1<br>10000 Prishtinë, Kosovë</p>
+      </div>
+      <div>
+        <h3>Kontakti</h3>
+        <p>Tel: <a href="tel:+38338500500">038 500 500</a><br>
+        Email: <a href="mailto:info@spitalidardania.org">info@spitalidardania.org</a></p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Spitali Rajonal Dardania. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script>
+    var toggle = document.querySelector('.menu-toggle');
+    var nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
