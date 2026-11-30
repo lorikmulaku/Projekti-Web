@@ -1,11 +1,12 @@
 :root {
-  --primary: #3d7a78;
-  --primary-dark: #2e5e5c;
-  --text: #333333;
-  --muted: #666666;
-  --light-bg: #f4f7f7;
-  --border: #d9e2e1;
-  --white: #ffffff;
+  --primary: #375534;
+  --primary-dark: #0F2A1D;
+  --secondary: #6B9071;
+  --text: #0F2A1D;
+  --muted: #0F2A1D;
+  --light-bg: #E3EED4;
+  --border: #AEC3B0;
+  --white: #FFFFFF;
 
   --font: Arial, Helvetica, sans-serif;
 
@@ -15,7 +16,7 @@
   --space-lg: 24px;
   --space-xl: 40px;
 
-  --radius: 4px;
+  --radius: 5px;
   --container-width: 1100px;
 }
 
@@ -112,6 +113,25 @@ h3 {
   border-color: var(--primary);
 }
 
+input,
+select,
+textarea {
+  font-family: var(--font);
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-sm);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: 1px solid var(--primary);
+}
+
 .emergency-bar {
   background: #a83232;
   color: var(--white);
@@ -133,15 +153,14 @@ h3 {
 
 .site-header {
   background: var(--white);
-  border-bottom: 3px solid var(--primary);
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-md) 0;
 }
 
 .header-inner {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding-top: var(--space-md);
-  padding-bottom: var(--space-md);
+  align-items: center;
 }
 
 .logo {
@@ -165,10 +184,13 @@ h3 {
   padding: var(--space-xs) 0;
 }
 
-.main-nav a:hover,
-.main-nav a.active {
+.main-nav a:hover {
   color: var(--primary);
   text-decoration: none;
+}
+
+.main-nav a.active {
+  color: var(--primary);
   border-bottom: 2px solid var(--primary);
 }
 
@@ -200,7 +222,7 @@ h3 {
 
 .image-placeholder {
   flex: 2;
-  background: #d9dde0;
+  background: var(--light-bg);
   color: var(--muted);
   height: 240px;
   display: flex;
@@ -225,7 +247,7 @@ h3 {
   flex: 0 0 calc((100% - 40px) / 3);
   background: var(--white);
   border: 1px solid var(--border);
-  border-left: 3px solid var(--primary);
+  border-left: 3px solid var(--secondary);
   padding: var(--space-md) 18px;
 }
 
@@ -268,7 +290,7 @@ th {
 
 .site-footer {
   background: var(--primary-dark);
-  color: #e6ecf0;
+  color: var(--light-bg);
   padding-top: 30px;
   font-size: 0.95rem;
 }
@@ -292,7 +314,94 @@ th {
   font-size: 0.85rem;
 }
 
+/* Faqja Shërbimet */
+.services-intro {
+  background: var(--light-bg);
+  padding: var(--space-xl) 0;
+}
+
+.services-intro p {
+  max-width: 700px;
+}
+
+.services-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xl);
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+}
+
+.services {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.service-card {
+  flex: 0 0 calc((100% - 2 * var(--space-lg)) / 3);
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+}
+
+.service-card ul {
+  flex: 1;
+  padding-left: 18px;
+  margin-bottom: var(--space-md);
+  font-size: 0.95rem;
+}
+
+.service-price {
+  font-weight: bold;
+  margin-bottom: var(--space-md);
+}
+
+.service-card .btn {
+  align-self: flex-start;
+}
+
+.services-info {
+  flex: 0 0 260px;
+  background: var(--light-bg);
+  border-left: 3px solid var(--secondary);
+  border-radius: var(--radius);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.services-info ul {
+  list-style: none;
+  margin-bottom: var(--space-lg);
+}
+
+.services-info li {
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.emergency-number {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
 @media (max-width: 900px) {
+  .services-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-info {
+    flex: none;
+  }
+
+  .service-card {
+    flex-basis: calc((100% - var(--space-lg)) / 2);
+  }
+
   .intro {
     flex-direction: column;
     align-items: stretch;
@@ -347,7 +456,8 @@ th {
     border-bottom: none;
   }
 
-  .department-list li {
+  .department-list li,
+  .service-card {
     flex-basis: 100%;
   }
 
