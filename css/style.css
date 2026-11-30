@@ -388,7 +388,97 @@ th {
   font-weight: bold;
 }
 
+/* Format */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.form-group label {
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form .btn {
+  align-self: flex-start;
+}
+
+.form-message {
+  font-weight: bold;
+}
+
+.form-message.success {
+  color: var(--primary);
+}
+
+/* Faqja Kontakti */
+.contact-intro {
+  background: var(--light-bg);
+  padding: var(--space-xl) 0;
+}
+
+.contact-intro p {
+  max-width: 700px;
+}
+
+.contact-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xl);
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+}
+
+.contact-layout > section {
+  flex: 2;
+}
+
+.contact-info {
+  flex: 1;
+  background: var(--light-bg);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+}
+
+.contact-info p {
+  margin-bottom: var(--space-md);
+}
+
+.faq {
+  padding-bottom: var(--space-xl);
+}
+
+.faq p {
+  margin: var(--space-sm) 0;
+}
+
+.faq-controls {
+  display: flex;
+  gap: var(--space-sm);
+}
+
 @media (max-width: 900px) {
+  .contact-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
   .services-layout {
     flex-direction: column;
     align-items: stretch;

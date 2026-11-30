@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakti - Klinika Shëndeti</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="emergency-bar">
+    <div class="container">
+      <strong>Urgjenca 24/7</strong>
+      <span>Telefoni: <a href="tel:112">112</a> &middot; <a href="tel:+38338500600">038 500 600</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Klinika Shëndeti</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menyja</button>
+      <nav id="main-nav" class="main-nav">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="sherbimet.html">Shërbimet</a></li>
+          <li><a href="kontakti.html" class="active">Kontakti</a></li>
+          <li><a href="login.html">Kyçu</a></li>
+          <li><a href="register.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-intro">
+      <div class="container">
+        <h1>Na kontaktoni</h1>
+        <p>Për pyetje, rezervime ose ankesa, na shkruani përmes formës më poshtë ose na telefononi gjatë orarit të punës.</p>
+      </div>
+    </section>
+
+    <div class="contact-layout container">
+      <section>
+        <h2>Na shkruani</h2>
+        <form class="form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Emri</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Tema</label>
+            <select id="topic" name="topic" required>
+              <option value="">Zgjidhni temën</option>
+              <option value="pyetje">Pyetje e përgjithshme</option>
+              <option value="rezervim">Rezervim</option>
+              <option value="ankese">Ankesë</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesazhi</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Dërgo</button>
+          <p class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <aside class="contact-info">
+        <h3>Adresa</h3>
+        <p>Rruga e Spitalit, nr. 1<br>10000 Prishtinë, Kosovë</p>
+
+        <h3>Telefoni</h3>
+        <p><a href="tel:+38338500500">038 500 500</a></p>
+
+        <h3>Email</h3>
+        <p><a href="mailto:info@spitalidardania.org">info@spitalidardania.org</a></p>
+
+        <h3>Orari i punës</h3>
+        <p>E hënë - E premte: 07:30 - 15:30<br>E shtunë - E diel: mbyllur</p>
+
+        <h3>Urgjenca</h3>
+        <p class="emergency-number"><a href="tel:112">112</a></p>
+        <p>ose <a href="tel:+38338500600">038 500 600</a>, 24 orë në ditë</p>
+      </aside>
+    </div>
+
+    <section class="faq container">
+      <h2>Pyetje të shpeshta</h2>
+      <h3 id="faq-question"></h3>
+      <p id="faq-answer"></p>
+      <div class="faq-controls">
+        <button type="button" class="btn btn-outline" id="faq-prev">Para</button>
+        <button type="button" class="btn btn-outline" id="faq-next">Pas</button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakti" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h3>Spitali Rajonal Dardania</h3>
+        <p>Rruga e Spitalit, nr. 1<br>10000 Prishtinë, Kosovë</p>
+      </div>
+      <div>
+        <h3>Kontakti</h3>
+        <p>Tel: <a href="tel:+38338500500">038 500 500</a><br>
+        Email: <a href="mailto:info@spitalidardania.org">info@spitalidardania.org</a></p>
+      </div>
+    </div>
+    <div class="container copyright">
+      <p>&copy; 2026 Spitali Rajonal Dardania. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+  </footer>
+
+  <script>
+    var toggle = document.querySelector('.menu-toggle');
+    var nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+  </script>
+  <script src="js/contact.js"></script>
+  <script src="js/faq.js"></script>
+</body>
+</html>
