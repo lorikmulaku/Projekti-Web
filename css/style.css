@@ -291,7 +291,7 @@ th {
 .site-footer {
   background: var(--primary-dark);
   color: var(--light-bg);
-  padding-top: 30px;
+  padding-top: var(--space-xl);
   font-size: 0.95rem;
 }
 
@@ -300,18 +300,36 @@ th {
   color: var(--white);
 }
 
-.footer-inner {
-  display: flex;
-  gap: 60px;
-  flex-wrap: wrap;
+.site-footer a:hover {
+  color: var(--light-bg);
 }
 
-.copyright {
+.site-footer ul {
+  list-style: none;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xl);
+}
+
+.footer-inner > div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-inner p {
+  margin-bottom: var(--space-sm);
+}
+
+.footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.2);
-  margin-top: 20px;
-  padding-top: 12px;
-  padding-bottom: 12px;
-  font-size: 0.85rem;
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  padding-bottom: var(--space-md);
+  text-align: center;
+  font-size: 0.85rem; 
 }
 
 /* Faqja Shërbimet */
