@@ -13,3 +13,20 @@ toggleButtons.forEach(function (button) {
     }
   });
 });
+
+function showMessage(form, text, type) {
+  const message = form.querySelector('.form-message');
+  message.textContent = text;
+  message.className = 'form-message ' + type;
+}
+
+const loginForm = document.getElementById('login-form');
+
+if (loginForm) {
+  loginForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    showMessage(loginForm, 'U kyçët me sukses.', 'success');
+    document.getElementById('email').value = '';
+    document.getElementById('password').value = '';
+  });
+}

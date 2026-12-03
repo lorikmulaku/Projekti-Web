@@ -476,11 +476,24 @@ th {
 }
 
 .form-message {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
   font-weight: bold;
 }
 
+.form-message:empty {
+  display: none;
+}
+
+.form-message.error {
+  color: #8a1f1f;
+  background: #fbeaea;
+}
+
 .form-message.success {
-  color: var(--primary);
+  color: var(--primary-dark);
+  background: var(--light-bg);
 }
 
 /* Faqja Kontakti */
