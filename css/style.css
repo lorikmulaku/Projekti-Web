@@ -411,6 +411,16 @@ th {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  max-width: 420px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+}
+
+.form-title {
+  text-align: center;
 }
 
 .form-group {
@@ -431,6 +441,16 @@ th {
 
 .form-group textarea {
   resize: vertical;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.checkbox-row input {
+  width: auto;
 }
 
 .form .btn {
