@@ -74,6 +74,33 @@
               <label for="mashkull">Mashkull</label>
             </div>
           </fieldset>
+
+          <div class="form-group">
+            <label for="fjalekalimi">Fjalëkalimi</label>
+            <div class="password-field">
+              <input type="password" id="fjalekalimi" name="fjalekalimi">
+              <button type="button" class="toggle-password" data-target="fjalekalimi">Shfaq</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="konfirmoFjalekalimin">Konfirmo fjalëkalimin</label>
+            <div class="password-field">
+              <input type="password" id="konfirmoFjalekalimin" name="konfirmoFjalekalimin">
+              <button type="button" class="toggle-password" data-target="konfirmoFjalekalimin">Shfaq</button>
+            </div>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="kushtet" name="kushtet" value="po">
+            <label for="kushtet">Pranoj kushtet e përdorimit</label>
+          </div>
+
+          <button type="submit" class="btn" id="btnRegjistrohu">Regjistrohu</button>
+
+          <p class="form-message" id="mesazhiRegjistrimit"></p>
+
+          <p>Keni llogari? <a href="login.html">Kyçu</a></p>
         </form>
       </section>
     </div>
@@ -105,5 +132,6 @@
     </div>
   </footer>
 
+  <script src="js/login.js"></script>
 </body>
 </html>
