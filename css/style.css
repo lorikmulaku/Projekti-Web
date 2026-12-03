@@ -453,6 +453,24 @@ th {
   width: auto;
 }
 
+.password-field {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.password-field input {
+  flex: 1;
+}
+
+.toggle-password {
+  padding: 0 var(--space-md);
+  font-family: var(--font);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
 .form .btn {
   align-self: flex-start;
 }
