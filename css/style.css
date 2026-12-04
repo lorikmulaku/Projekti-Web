@@ -249,6 +249,79 @@ textarea:focus {
   font-weight: bold;
 }
 
+.slider {
+  padding-top: var(--space-xl);
+}
+
+.slider .container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.slides {
+  flex: 1;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.slide-img {
+  flex: 1;
+  height: 260px;
+  background: var(--light-bg);
+  border-radius: var(--radius);
+}
+
+.slide-text {
+  flex: 1;
+}
+
+.slider-prev,
+.slider-next {
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.slider-prev:hover,
+.slider-next:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: var(--border);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: var(--primary);
+}
+
 .departments {
   background: var(--light-bg);
   padding: var(--space-xl) 0;
@@ -618,6 +691,10 @@ legend {
     flex-direction: column;
   }
 
+  .footer-inner {
+    flex-direction: column;
+  }
+
   .department-list li {
     flex-basis: calc((100% - 20px) / 2);
   }
@@ -681,6 +758,16 @@ legend {
 
   .intro h1 {
     font-size: 1.6rem;
+  }
+
+  .slide.active {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .slide-img {
+    flex: none;
+    height: 180px;
   }
 }
 
