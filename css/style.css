@@ -322,6 +322,81 @@ textarea:focus {
   background: var(--primary);
 }
 
+.doctors-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-xl);
+}
+
+.filter {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.filter h2 {
+  font-size: 1.2rem;
+}
+
+#category-filter {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.filter-btn {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font);
+  font-size: 1rem;
+  text-align: left;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  border-color: var(--primary);
+}
+
+.filter-btn.active {
+  color: var(--white);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.doctors {
+  flex: 1;
+}
+
+#doctor-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.doctor-card {
+  flex: 0 0 30%;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+}
+
+.doctor-category {
+  font-size: 0.9rem;
+  color: var(--secondary);
+  margin-bottom: var(--space-sm);
+}
+
+.doctor-card .btn {
+  margin-top: var(--space-md);
+  align-self: flex-start;
+}
+
 .departments {
   background: var(--light-bg);
   padding: var(--space-xl) 0;

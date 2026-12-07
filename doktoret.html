@@ -27,6 +27,19 @@
         <div class="container">
             <section>
                 <h1 class="page-title">Mjekët tanë</h1>
+
+                <div class="doctors-layout">
+                    <aside class="filter">
+                        <h2>Kategoritë</h2>
+                        <ul id="category-filter">
+                            <li><button class="filter-btn active" data-category="">Të gjitha</button></li>
+                        </ul>
+                    </aside>
+
+                    <section class="doctors">
+                        <div id="doctor-cards"></div>
+                    </section>
+                </div>
             </section>
         </div>
     </main>
@@ -56,5 +69,8 @@
             <p>&copy; 2026 Klinika Shëndeti. Urgjenca: <a href="tel:112">112</a></p>
         </div>
     </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/doctors.js"></script>
 </body>
 </html>
