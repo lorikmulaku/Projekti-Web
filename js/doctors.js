@@ -12,6 +12,19 @@ function createDoctorCard(doctor) {
   category.className = 'doctor-category';
   category.textContent = doctor.category;
 
+  // mjeket pa vetine available (te ruajtur me heret) llogariten ne dispozicion
+  const neDispozicion = doctor.available !== false;
+
+  const statusi = document.createElement('span');
+
+  if (neDispozicion) {
+    statusi.className = 'doctor-status available';
+    statusi.textContent = 'Në dispozicion';
+  } else {
+    statusi.className = 'doctor-status unavailable';
+    statusi.textContent = 'Jo në dispozicion';
+  }
+
   const description = document.createElement('p');
   description.textContent = doctor.description;
 
@@ -20,8 +33,13 @@ function createDoctorCard(doctor) {
   button.setAttribute('data-id', doctor.id);
   button.textContent = 'Rezervo konsultë';
 
+  if (!neDispozicion) {
+    button.setAttribute('disabled', 'disabled');
+  }
+
   card.appendChild(name);
   card.appendChild(category);
+  card.appendChild(statusi);
   card.appendChild(description);
   card.appendChild(button);
 

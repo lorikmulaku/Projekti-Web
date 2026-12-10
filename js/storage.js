@@ -59,31 +59,37 @@ function seedDoctors() {
     {
       name: 'Dr. Arta Krasniqi',
       category: 'Mjekësi familjare',
+      available: true,
       description: 'Kontrolla të përgjithshme dhe referim te specialisti kur nevojitet.'
     },
     {
       name: 'Dr. Besnik Hoxha',
       category: 'Kardiologji',
+      available: true,
       description: 'Kontrolla të zemrës, EKG dhe matja e tensionit.'
     },
     {
       name: 'Dr. Drita Berisha',
       category: 'Pediatri',
+      available: true,
       description: 'Kontrolla për fëmijët nga lindja deri në moshën 18 vjeç.'
     },
     {
       name: 'Dr. Ilir Gashi',
       category: 'Ortopedi',
+      available: false,
       description: 'Trajtimi i dhimbjeve dhe lëndimeve të kockave e nyjeve.'
     },
     {
       name: 'Dr. Vjosa Morina',
       category: 'Dermatologji',
+      available: true,
       description: 'Kontrolla të lëkurës dhe të nishaneve, trajtimi i aknes dhe i ekzemës.'
     },
     {
       name: 'Dr. Liridona Shala',
       category: 'Gjinekologji',
+      available: true,
       description: 'Kontrolla gjinekologjike dhe përcjellja e shtatzënisë.'
     }
   ];

@@ -131,6 +131,15 @@ h3 {
   border-color: var(--primary);
 }
 
+/* butoni i caktivizuar: gri dhe pa ndryshim ne hover */
+.btn:disabled,
+.btn:disabled:hover {
+  color: #8c8c8c;
+  background: #e6e6e6;
+  border-color: #e6e6e6;
+  cursor: not-allowed;
+}
+
 input,
 select,
 textarea {
@@ -424,6 +433,7 @@ textarea:focus {
 #doctor-cards {
   display: flex;
   flex-wrap: wrap;
+  align-items: stretch;
   gap: var(--space-lg);
 }
 
@@ -443,8 +453,33 @@ textarea:focus {
   margin-bottom: var(--space-sm);
 }
 
+.doctor-status {
+  align-self: flex-start;
+  margin-bottom: var(--space-sm);
+  padding: 2px var(--space-sm);
+  font-size: 0.8rem;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.doctor-status.available {
+  color: #375534;
+  background: #E3EED4;
+}
+
+.doctor-status.unavailable {
+  color: #8A2B2B;
+  background: #F6E3E3;
+}
+
+/* hapesira mes pershkrimit dhe butonit, edhe te karta me pershkrimin me te gjate */
+.doctor-card p:last-of-type {
+  margin-bottom: var(--space-md);
+}
+
+/* margin-top: auto e shtyn butonin ne fund te kartes */
 .doctor-card .btn {
-  margin-top: var(--space-md);
+  margin-top: auto;
   align-self: flex-start;
 }
 
