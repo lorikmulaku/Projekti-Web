@@ -316,15 +316,23 @@ textarea:focus {
   gap: var(--space-lg);
 }
 
+/* object-fit: cover e pret foton qe ta mbushe kornizen pa e shtremberuar */
 .slide-img {
-  flex: 1;
-  height: 260px;
+  flex: 3 1 0;
+  min-width: 0;
+  height: 360px;
+  object-fit: cover;
   background: var(--light-bg);
   border-radius: var(--radius);
 }
 
+/* foto e urgjences eshte vertikale: mbaje mbishkrimin dhe korridorin */
+.slide-img-urgjenca {
+  object-position: center 42%;
+}
+
 .slide-text {
-  flex: 1;
+  flex: 2 1 0;
 }
 
 .slider-prev,
@@ -920,7 +928,8 @@ legend {
 
   .slide-img {
     flex: none;
-    height: 180px;
+    width: 100%;
+    height: 240px;
   }
 }
 
