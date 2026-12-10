@@ -77,6 +77,32 @@ function setupFilter() {
   }
 }
 
+// faqja e sherbimeve dergon kategorine ne adrese, p.sh. doktoret.html?kategoria=Kardiologji
+function getCategoryFromUrl() {
+  const params = new URLSearchParams(window.location.search);
+  const category = params.get('kategoria');
+
+  if (CATEGORIES.indexOf(category) === -1) {
+    return '';
+  }
+
+  return category;
+}
+
+function selectCategory(category) {
+  const buttons = document.querySelectorAll('.filter-btn');
+
+  for (let i = 0; i < buttons.length; i++) {
+    if (buttons[i].getAttribute('data-category') === category) {
+      buttons[i].className = 'filter-btn active';
+    } else {
+      buttons[i].className = 'filter-btn';
+    }
+  }
+
+  renderDoctors(category);
+}
+
 addCategoryButtons();
 setupFilter();
-renderDoctors('');
+selectCategory(getCategoryFromUrl());

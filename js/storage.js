@@ -75,6 +75,16 @@ function seedDoctors() {
       name: 'Dr. Ilir Gashi',
       category: 'Ortopedi',
       description: 'Trajtimi i dhimbjeve dhe lëndimeve të kockave e nyjeve.'
+    },
+    {
+      name: 'Dr. Vjosa Morina',
+      category: 'Dermatologji',
+      description: 'Kontrolla të lëkurës dhe të nishaneve, trajtimi i aknes dhe i ekzemës.'
+    },
+    {
+      name: 'Dr. Liridona Shala',
+      category: 'Gjinekologji',
+      description: 'Kontrolla gjinekologjike dhe përcjellja e shtatzënisë.'
     }
   ];
 
