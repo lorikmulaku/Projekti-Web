@@ -509,8 +509,88 @@ textarea:focus {
 }
 
 .hours {
-  padding-top: var(--space-xl);
-  padding-bottom: var(--space-xl);
+  padding: var(--space-xl) 0;
+}
+
+.hours-intro {
+  margin-bottom: var(--space-lg);
+}
+
+.hours-intro p {
+  max-width: 520px;
+}
+
+/* tri kartat me gjeresi dhe lartesi te njejte */
+.hours-grid {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-lg);
+}
+
+.hours-card {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: var(--space-lg);
+  box-shadow: 0 8px 24px rgba(15, 42, 29, 0.08);
+}
+
+.hours-card h3 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.hours-card h3 svg {
+  color: var(--primary);
+}
+
+.week-list {
+  list-style: none;
+}
+
+.week-list li {
+  display: flex;
+  justify-content: space-between;
+  font-variant-numeric: tabular-nums;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.week-list li:last-child {
+  border-bottom: none;
+}
+
+.week-list li.closed > span:last-child {
+  color: #8A2B2B;
+}
+
+.week-list li.today {
+  font-weight: bold;
+  background: var(--light-bg);
+  border-radius: var(--radius);
+}
+
+/* shenimi qendron ne fund te kartes */
+.hours-note {
+  margin-top: auto;
+  padding-top: var(--space-md);
+  font-size: 0.85rem;
+  color: var(--secondary);
+}
+
+.today-label {
+  margin-left: var(--space-sm);
+  padding: 1px 8px;
+  font-size: 0.75rem;
+  color: var(--white);
+  background: var(--primary);
+  border-radius: 999px;
 }
 
 .table-wrap {
@@ -830,6 +910,10 @@ legend {
 }
 
 @media (max-width: 900px) {
+  .hours-grid {
+    flex-direction: column;
+  }
+
   .header-inner {
     flex-wrap: wrap;
     row-gap: var(--space-sm);
@@ -876,6 +960,10 @@ legend {
 }
 
 @media (max-width: 600px) {
+  .hours-card {
+    padding: var(--space-md);
+  }
+
   .header-inner {
     flex-wrap: wrap;
   }
